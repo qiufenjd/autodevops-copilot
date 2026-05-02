@@ -1,0 +1,21 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f5f7fb;
+  color: #162033;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+.shell { width: min(1080px, calc(100% - 32px)); margin: 0 auto; padding: 48px 0; }
+.hero { margin-bottom: 24px; }
+.eyebrow { color: #4c67ff; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+h1 { font-size: clamp(36px, 7vw, 72px); line-height: .95; margin: 0 0 16px; }
+.subtitle { font-size: 18px; color: #526173; max-width: 720px; }
+.card { background: white; border: 1px solid #e4e8f0; border-radius: 24px; padding: 24px; box-shadow: 0 20px 60px rgba(22, 32, 51, .08); margin: 20px 0; }
+label { display: block; font-weight: 700; margin-bottom: 8px; }
+input[type="text"], input:not([type]) { width: 100%; padding: 14px 16px; border: 1px solid #cfd6e4; border-radius: 14px; font-size: 16px; }
+.checkbox { display: flex; gap: 10px; align-items: center; margin: 16px 0; font-weight: 600; }
+button { border: 0; border-radius: 14px; padding: 14px 20px; font-size: 16px; font-weight: 800; cursor: pointer; background: #162033; color: white; }
+pre { white-space: pre-wrap; overflow-x: auto; background: #0e1726; color: #e8edf7; padding: 18px; border-radius: 16px; }
+.error pre { background: #3a1010; }
+@media (max-width: 640px) { .shell { width: min(100% - 20px, 1080px); padding: 24px 0; } .card { padding: 18px; border-radius: 18px; } }

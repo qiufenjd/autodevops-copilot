@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AutoDevOps Copilot</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">Multi-agent engineering review</p>
+      <h1>AutoDevOps Copilot</h1>
+      <p class="subtitle">Scan a Python repository, detect risks, generate patches, suggest tests, and write a deployment-readiness report.</p>
+    </section>
+
+    <section class="card">
+      <form action="/review" method="post">
+        <label for="repo_path">Repository path</label>
+        <input id="repo_path" name="repo_path" placeholder="/path/to/python/project" required />
+        <label class="checkbox">
+          <input type="checkbox" name="run_tests" value="true" />
+          Run pytest after review
+        </label>
+        <button type="submit">Run AI Agent Review</button>
+      </form>
+    </section>
+
+    {% if error %}
+    <section class="card error">
+      <h2>Error</h2>
+      <pre>{{ error }}</pre>
+    </section>
+    {% endif %}
+
+    {% if report %}
+    <section class="card report">
+      <h2>Generated Report</h2>
+      <pre>{{ report }}</pre>
+    </section>
+    {% endif %}
+  </main>
+</body>
+</html>
